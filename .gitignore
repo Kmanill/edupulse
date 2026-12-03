@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+data/students_week6.csv
